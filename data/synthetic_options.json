@@ -1,0 +1,531 @@
+{
+  "spot": 90000.0,
+  "description": "Synthetic European call options with Black-Scholes smile. Spot=90000.0, base_IV=0.55, 75 options across 5 maturities (15d, 30d, 60d, 90d, 180d). Smile: skew=-0.15, curvature=0.8, noise=0.5%.",
+  "options": [
+    {
+      "log_moneyness": -0.25,
+      "maturity": 0.04106776,
+      "market_iv": 0.588724,
+      "strike": 70092.07,
+      "price": 19969.9086
+    },
+    {
+      "log_moneyness": -0.214286,
+      "maturity": 0.04106776,
+      "market_iv": 0.566246,
+      "strike": 72640.6,
+      "price": 17470.8425
+    },
+    {
+      "log_moneyness": -0.178571,
+      "maturity": 0.04106776,
+      "market_iv": 0.554698,
+      "strike": 75281.79,
+      "price": 14938.8749
+    },
+    {
+      "log_moneyness": -0.142857,
+      "maturity": 0.04106776,
+      "market_iv": 0.540614,
+      "strike": 78019.01,
+      "price": 12395.0154
+    },
+    {
+      "log_moneyness": -0.107143,
+      "maturity": 0.04106776,
+      "market_iv": 0.520456,
+      "strike": 80855.76,
+      "price": 9870.8601
+    },
+    {
+      "log_moneyness": -0.071429,
+      "maturity": 0.04106776,
+      "market_iv": 0.51177,
+      "strike": 83795.65,
+      "price": 7514.9559
+    },
+    {
+      "log_moneyness": -0.035714,
+      "maturity": 0.04106776,
+      "market_iv": 0.50703,
+      "strike": 86842.43,
+      "price": 5418.1631
+    },
+    {
+      "log_moneyness": 0.0,
+      "maturity": 0.04106776,
+      "market_iv": 0.499537,
+      "strike": 90000.0,
+      "price": 3633.1693
+    },
+    {
+      "log_moneyness": 0.035714,
+      "maturity": 0.04106776,
+      "market_iv": 0.49595,
+      "strike": 93272.37,
+      "price": 2265.736
+    },
+    {
+      "log_moneyness": 0.071429,
+      "maturity": 0.04106776,
+      "market_iv": 0.49159,
+      "strike": 96663.73,
+      "price": 1288.9159
+    },
+    {
+      "log_moneyness": 0.107143,
+      "maturity": 0.04106776,
+      "market_iv": 0.49561,
+      "strike": 100178.39,
+      "price": 697.9837
+    },
+    {
+      "log_moneyness": 0.142857,
+      "maturity": 0.04106776,
+      "market_iv": 0.497152,
+      "strike": 103820.85,
+      "price": 342.9061
+    },
+    {
+      "log_moneyness": 0.178571,
+      "maturity": 0.04106776,
+      "market_iv": 0.499218,
+      "strike": 107595.74,
+      "price": 154.938
+    },
+    {
+      "log_moneyness": 0.214286,
+      "maturity": 0.04106776,
+      "market_iv": 0.507766,
+      "strike": 111507.89,
+      "price": 69.9024
+    },
+    {
+      "log_moneyness": 0.25,
+      "maturity": 0.04106776,
+      "market_iv": 0.514027,
+      "strike": 115562.29,
+      "price": 28.872
+    },
+    {
+      "log_moneyness": -0.25,
+      "maturity": 0.08213552,
+      "market_iv": 0.604283,
+      "strike": 70092.07,
+      "price": 20364.6046
+    },
+    {
+      "log_moneyness": -0.214286,
+      "maturity": 0.08213552,
+      "market_iv": 0.589352,
+      "strike": 72640.6,
+      "price": 18022.115
+    },
+    {
+      "log_moneyness": -0.178571,
+      "maturity": 0.08213552,
+      "market_iv": 0.568945,
+      "strike": 75281.79,
+      "price": 15646.0265
+    },
+    {
+      "log_moneyness": -0.142857,
+      "maturity": 0.08213552,
+      "market_iv": 0.559592,
+      "strike": 78019.01,
+      "price": 13350.9513
+    },
+    {
+      "log_moneyness": -0.107143,
+      "maturity": 0.08213552,
+      "market_iv": 0.544509,
+      "strike": 80855.76,
+      "price": 11086.5411
+    },
+    {
+      "log_moneyness": -0.071429,
+      "maturity": 0.08213552,
+      "market_iv": 0.533692,
+      "strike": 83795.65,
+      "price": 8965.4016
+    },
+    {
+      "log_moneyness": -0.035714,
+      "maturity": 0.08213552,
+      "market_iv": 0.523978,
+      "strike": 86842.43,
+      "price": 7019.6583
+    },
+    {
+      "log_moneyness": 0.0,
+      "maturity": 0.08213552,
+      "market_iv": 0.522565,
+      "strike": 90000.0,
+      "price": 5372.2054
+    },
+    {
+      "log_moneyness": 0.035714,
+      "maturity": 0.08213552,
+      "market_iv": 0.514655,
+      "strike": 93272.37,
+      "price": 3907.8976
+    },
+    {
+      "log_moneyness": 0.071429,
+      "maturity": 0.08213552,
+      "market_iv": 0.511659,
+      "strike": 96663.73,
+      "price": 2756.3675
+    },
+    {
+      "log_moneyness": 0.107143,
+      "maturity": 0.08213552,
+      "market_iv": 0.5116,
+      "strike": 100178.39,
+      "price": 1884.7385
+    },
+    {
+      "log_moneyness": 0.142857,
+      "maturity": 0.08213552,
+      "market_iv": 0.515657,
+      "strike": 103820.85,
+      "price": 1265.5125
+    },
+    {
+      "log_moneyness": 0.178571,
+      "maturity": 0.08213552,
+      "market_iv": 0.519061,
+      "strike": 107595.74,
+      "price": 819.0574
+    },
+    {
+      "log_moneyness": 0.214286,
+      "maturity": 0.08213552,
+      "market_iv": 0.525063,
+      "strike": 111507.89,
+      "price": 523.1118
+    },
+    {
+      "log_moneyness": 0.25,
+      "maturity": 0.08213552,
+      "market_iv": 0.533036,
+      "strike": 115562.29,
+      "price": 331.3389
+    },
+    {
+      "log_moneyness": -0.25,
+      "maturity": 0.16427105,
+      "market_iv": 0.632654,
+      "strike": 70092.07,
+      "price": 21677.9621
+    },
+    {
+      "log_moneyness": -0.214286,
+      "maturity": 0.16427105,
+      "market_iv": 0.606095,
+      "strike": 72640.6,
+      "price": 19447.8941
+    },
+    {
+      "log_moneyness": -0.178571,
+      "maturity": 0.16427105,
+      "market_iv": 0.589234,
+      "strike": 75281.79,
+      "price": 17296.178
+    },
+    {
+      "log_moneyness": -0.142857,
+      "maturity": 0.16427105,
+      "market_iv": 0.573862,
+      "strike": 78019.01,
+      "price": 15181.3694
+    },
+    {
+      "log_moneyness": -0.107143,
+      "maturity": 0.16427105,
+      "market_iv": 0.565443,
+      "strike": 80855.76,
+      "price": 13197.4363
+    },
+    {
+      "log_moneyness": -0.071429,
+      "maturity": 0.16427105,
+      "market_iv": 0.55637,
+      "strike": 83795.65,
+      "price": 11289.3322
+    },
+    {
+      "log_moneyness": -0.035714,
+      "maturity": 0.16427105,
+      "market_iv": 0.544519,
+      "strike": 86842.43,
+      "price": 9449.1178
+    },
+    {
+      "log_moneyness": 0.0,
+      "maturity": 0.16427105,
+      "market_iv": 0.53619,
+      "strike": 90000.0,
+      "price": 7787.4912
+    },
+    {
+      "log_moneyness": 0.035714,
+      "maturity": 0.16427105,
+      "market_iv": 0.531913,
+      "strike": 93272.37,
+      "price": 6337.1432
+    },
+    {
+      "log_moneyness": 0.071429,
+      "maturity": 0.16427105,
+      "market_iv": 0.533549,
+      "strike": 96663.73,
+      "price": 5136.8273
+    },
+    {
+      "log_moneyness": 0.107143,
+      "maturity": 0.16427105,
+      "market_iv": 0.533539,
+      "strike": 100178.39,
+      "price": 4078.0253
+    },
+    {
+      "log_moneyness": 0.142857,
+      "maturity": 0.16427105,
+      "market_iv": 0.534798,
+      "strike": 103820.85,
+      "price": 3196.279
+    },
+    {
+      "log_moneyness": 0.178571,
+      "maturity": 0.16427105,
+      "market_iv": 0.535389,
+      "strike": 107595.74,
+      "price": 2456.1098
+    },
+    {
+      "log_moneyness": 0.214286,
+      "maturity": 0.16427105,
+      "market_iv": 0.543674,
+      "strike": 111507.89,
+      "price": 1930.2505
+    },
+    {
+      "log_moneyness": 0.25,
+      "maturity": 0.16427105,
+      "market_iv": 0.551273,
+      "strike": 115562.29,
+      "price": 1499.8617
+    },
+    {
+      "log_moneyness": -0.25,
+      "maturity": 0.24640657,
+      "market_iv": 0.637798,
+      "strike": 70092.07,
+      "price": 22963.6447
+    },
+    {
+      "log_moneyness": -0.214286,
+      "maturity": 0.24640657,
+      "market_iv": 0.621174,
+      "strike": 72640.6,
+      "price": 20928.2005
+    },
+    {
+      "log_moneyness": -0.178571,
+      "maturity": 0.24640657,
+      "market_iv": 0.602571,
+      "strike": 75281.79,
+      "price": 18866.3122
+    },
+    {
+      "log_moneyness": -0.142857,
+      "maturity": 0.24640657,
+      "market_iv": 0.589351,
+      "strike": 78019.01,
+      "price": 16892.1456
+    },
+    {
+      "log_moneyness": -0.107143,
+      "maturity": 0.24640657,
+      "market_iv": 0.575051,
+      "strike": 80855.76,
+      "price": 14937.3041
+    },
+    {
+      "log_moneyness": -0.071429,
+      "maturity": 0.24640657,
+      "market_iv": 0.565214,
+      "strike": 83795.65,
+      "price": 13107.1724
+    },
+    {
+      "log_moneyness": -0.035714,
+      "maturity": 0.24640657,
+      "market_iv": 0.557734,
+      "strike": 86842.43,
+      "price": 11394.1185
+    },
+    {
+      "log_moneyness": 0.0,
+      "maturity": 0.24640657,
+      "market_iv": 0.545598,
+      "strike": 90000.0,
+      "price": 9694.5012
+    },
+    {
+      "log_moneyness": 0.035714,
+      "maturity": 0.24640657,
+      "market_iv": 0.544394,
+      "strike": 93272.37,
+      "price": 8298.2664
+    },
+    {
+      "log_moneyness": 0.071429,
+      "maturity": 0.24640657,
+      "market_iv": 0.541692,
+      "strike": 96663.73,
+      "price": 6997.8438
+    },
+    {
+      "log_moneyness": 0.107143,
+      "maturity": 0.24640657,
+      "market_iv": 0.54098,
+      "strike": 100178.39,
+      "price": 5859.4552
+    },
+    {
+      "log_moneyness": 0.142857,
+      "maturity": 0.24640657,
+      "market_iv": 0.543751,
+      "strike": 103820.85,
+      "price": 4905.7928
+    },
+    {
+      "log_moneyness": 0.178571,
+      "maturity": 0.24640657,
+      "market_iv": 0.552425,
+      "strike": 107595.74,
+      "price": 4162.7011
+    },
+    {
+      "log_moneyness": 0.214286,
+      "maturity": 0.24640657,
+      "market_iv": 0.551795,
+      "strike": 111507.89,
+      "price": 3383.7772
+    },
+    {
+      "log_moneyness": 0.25,
+      "maturity": 0.24640657,
+      "market_iv": 0.564823,
+      "strike": 115562.29,
+      "price": 2898.3642
+    },
+    {
+      "log_moneyness": -0.25,
+      "maturity": 0.49281314,
+      "market_iv": 0.650642,
+      "strike": 70092.07,
+      "price": 26477.6586
+    },
+    {
+      "log_moneyness": -0.214286,
+      "maturity": 0.49281314,
+      "market_iv": 0.636473,
+      "strike": 72640.6,
+      "price": 24643.3362
+    },
+    {
+      "log_moneyness": -0.178571,
+      "maturity": 0.49281314,
+      "market_iv": 0.621465,
+      "strike": 75281.79,
+      "price": 22785.8379
+    },
+    {
+      "log_moneyness": -0.142857,
+      "maturity": 0.49281314,
+      "market_iv": 0.608196,
+      "strike": 78019.01,
+      "price": 20966.0819
+    },
+    {
+      "log_moneyness": -0.107143,
+      "maturity": 0.49281314,
+      "market_iv": 0.596031,
+      "strike": 80855.76,
+      "price": 19183.1418
+    },
+    {
+      "log_moneyness": -0.071429,
+      "maturity": 0.49281314,
+      "market_iv": 0.585774,
+      "strike": 83795.65,
+      "price": 17468.0373
+    },
+    {
+      "log_moneyness": -0.035714,
+      "maturity": 0.49281314,
+      "market_iv": 0.574038,
+      "strike": 86842.43,
+      "price": 15752.8988
+    },
+    {
+      "log_moneyness": 0.0,
+      "maturity": 0.49281314,
+      "market_iv": 0.567349,
+      "strike": 90000.0,
+      "price": 14206.2986
+    },
+    {
+      "log_moneyness": 0.035714,
+      "maturity": 0.49281314,
+      "market_iv": 0.566748,
+      "strike": 93272.37,
+      "price": 12870.6594
+    },
+    {
+      "log_moneyness": 0.071429,
+      "maturity": 0.49281314,
+      "market_iv": 0.561493,
+      "strike": 96663.73,
+      "price": 11485.8467
+    },
+    {
+      "log_moneyness": 0.107143,
+      "maturity": 0.49281314,
+      "market_iv": 0.558192,
+      "strike": 100178.39,
+      "price": 10222.3743
+    },
+    {
+      "log_moneyness": 0.142857,
+      "maturity": 0.49281314,
+      "market_iv": 0.560368,
+      "strike": 103820.85,
+      "price": 9171.7953
+    },
+    {
+      "log_moneyness": 0.178571,
+      "maturity": 0.49281314,
+      "market_iv": 0.564779,
+      "strike": 107595.74,
+      "price": 8250.8173
+    },
+    {
+      "log_moneyness": 0.214286,
+      "maturity": 0.49281314,
+      "market_iv": 0.57468,
+      "strike": 111507.89,
+      "price": 7532.3834
+    },
+    {
+      "log_moneyness": 0.25,
+      "maturity": 0.49281314,
+      "market_iv": 0.581577,
+      "strike": 115562.29,
+      "price": 6805.9795
+    }
+  ]
+}

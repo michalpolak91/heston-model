@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Heston Model Calibrator: High-Performance C++17 Implementation"
+authors:
+  - given-names: Michael
+    orcid: ""
+repository-code: "https://github.com/USERNAME/heston-calibrator"
+license: MIT
+version: "1.0.0"
+date-released: "2025-01-01"
+abstract: >-
+  High-performance C++17 calibrator for the classical Heston stochastic
+  volatility model, featuring COS Fourier pricing, closed-form characteristic
+  function (Lord-Kahl formulation), and hybrid Differential Evolution /
+  Nelder-Mead / Levenberg-Marquardt optimisation with analytic Jacobian.
+  Zero external dependencies.
+keywords:
+  - Heston model
+  - stochastic volatility
+  - option pricing
+  - calibration
+  - Fourier methods
+  - COS method
+  - C++17
+references:
+  - type: article
+    authors:
+      - family-names: Heston
+        given-names: Steven L.
+    title: "A closed-form solution for options with stochastic volatility with applications to bond and currency options"
+    journal: "Review of Financial Studies"
+    year: 1993
+    volume: 6
+    issue: 2
+    start: 327
+    end: 343
+  - type: article
+    authors:
+      - family-names: Fang
+        given-names: Fang
+      - family-names: Oosterlee
+        given-names: Cornelis W.
+    title: "A novel pricing method for European options based on Fourier-cosine series expansions"
+    journal: "SIAM Journal on Scientific Computing"
+    year: 2009
+    volume: 31
+    issue: 2
+    start: 826
+    end: 848
+  - type: article
+    authors:
+      - family-names: Lord
+        given-names: Roger
+      - family-names: Kahl
+        given-names: Christian
+    title: "Complex logarithms in Heston-like models"
+    journal: "Mathematical Finance"
+    year: 2010
+    volume: 20
+    issue: 4
+    start: 671
+    end: 694

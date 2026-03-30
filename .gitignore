@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled shared libraries (build outputs — not tracked)
+*.so
+*.dll
+*.dylib
+*.lib
+*.exp
+*.pdb
+
+# Build directories
+cpp/build/
+build/
+
+# Local Python environment
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
